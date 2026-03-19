@@ -1,0 +1,12 @@
+# --- Core Deep Learning & Quantization ---
+torch>=2.2.0
+bitsandbytes>=0.43.0
+transformers>=4.40.0
+accelerate>=0.29.0
+
+# --- Evaluation & Utilities ---
+tqdm>=4.66.0
+
+# --- Data Processing & Visualization ---
+pandas>=2.0.0
+matplotlib>=3.7.0
