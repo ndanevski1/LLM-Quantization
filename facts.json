@@ -1,0 +1,802 @@
+[
+    {
+        "prompt": "In standard plotting conventions for a 'Variable A versus Variable B' graph, the variable plotted on the Y-axis is",
+        "target": "Variable A"
+    },
+    {
+        "prompt": "The distance of the bike segment in a 70.3 Ironman triathlon, in miles, is",
+        "target": "56"
+    },
+    {
+        "prompt": "The capital city of North Macedonia is",
+        "target": "Skopje"
+    },
+    {
+        "prompt": "The home arena of the Denver Nuggets basketball team is located in the city of",
+        "target": "Denver"
+    },
+    {
+        "prompt": "The R library commonly used for creating complex statistical plots and data visualizations is",
+        "target": "ggplot2"
+    },
+    {
+        "prompt": "Question: Which American-born Sinclair won the Nobel Prize for Literature in 1930?\nAnswer:",
+        "target": "Sinclair Lewis"
+    },
+    {
+        "prompt": "Question: Where in England was Dame Judi Dench born?\nAnswer:",
+        "target": "York"
+    },
+    {
+        "prompt": "Question: In which decade did Billboard magazine first publish and American hit chart?\nAnswer:",
+        "target": "1930s"
+    },
+    {
+        "prompt": "Question: From which country did Angola achieve independence in 1975?\nAnswer:",
+        "target": "Portugal"
+    },
+    {
+        "prompt": "Question: Which city does David Soul come from?\nAnswer:",
+        "target": "Chicago"
+    },
+    {
+        "prompt": "Question: Who won Super Bowl XX?\nAnswer:",
+        "target": "Chicago Bears"
+    },
+    {
+        "prompt": "Question: Which was the first European country to abolish capital punishment?\nAnswer:",
+        "target": "San Marino"
+    },
+    {
+        "prompt": "Question: In which country did he widespread use of ISDN begin in 1988?\nAnswer:",
+        "target": "Japan"
+    },
+    {
+        "prompt": "Question: What is Bruce Willis' real first name?\nAnswer:",
+        "target": "Walter"
+    },
+    {
+        "prompt": "Question: Which William wrote the novel Lord Of The Flies?\nAnswer:",
+        "target": "William Golding"
+    },
+    {
+        "prompt": "Question: Which innovation for the car was developed by Prince Henry of Prussia in 1911?\nAnswer:",
+        "target": "Windshield wiper"
+    },
+    {
+        "prompt": "Question: How is musician William Lee Conley better known?\nAnswer:",
+        "target": "Big Bill Broonzy"
+    },
+    {
+        "prompt": "Question: How is Joan Molinsky better known?\nAnswer:",
+        "target": "Joan Rivers"
+    },
+    {
+        "prompt": "Question: In which branch of the arts is Patricia Neary famous?\nAnswer:",
+        "target": "Ballet"
+    },
+    {
+        "prompt": "Question: Which country is Europe's largest silk producer?\nAnswer:",
+        "target": "Italy"
+    },
+    {
+        "prompt": "Question: The VS-300 was a type of what?\nAnswer:",
+        "target": "Helicopter"
+    },
+    {
+        "prompt": "Question: At which university did Joseph Goebbels become a doctor of philosophy?\nAnswer:",
+        "target": "Heidelberg"
+    },
+    {
+        "prompt": "Question: Which prince is Queen Elizabeth II's youngest son?\nAnswer:",
+        "target": "Prince Edward"
+    },
+    {
+        "prompt": "Question: When did the founder of Jehovah's Witnesses say the world would end?\nAnswer:",
+        "target": "1914"
+    },
+    {
+        "prompt": "Question: Who found the remains of the Titanic?\nAnswer:",
+        "target": "Robert Ballard"
+    },
+    {
+        "prompt": "Question: Who was the only Spice Girl not to have a middle name?\nAnswer:",
+        "target": "Victoria Beckham"
+    },
+    {
+        "prompt": "Question: What are the international registration letters of a vehicle from Algeria?\nAnswer:",
+        "target": "DZ"
+    },
+    {
+        "prompt": "Question: What star sign is Michael Caine?\nAnswer:",
+        "target": "Pisces"
+    },
+    {
+        "prompt": "Question: Who wrote the novel Evening Class?\nAnswer:",
+        "target": "Maeve Binchy"
+    },
+    {
+        "prompt": "Question: Which country does the airline Air Pacific come from?\nAnswer:",
+        "target": "Fiji"
+    },
+    {
+        "prompt": "Question: In which branch of the arts does Allegra Kent work?\nAnswer:",
+        "target": "Ballet"
+    },
+    {
+        "prompt": "Question: Who had a 70s No 1 hit with Billy, Don't Be A Hero?\nAnswer:",
+        "target": "Bo Donaldson and The Heywoods"
+    },
+    {
+        "prompt": "Question: Banting and Best pioneered the use of what?\nAnswer:",
+        "target": "Insulin"
+    },
+    {
+        "prompt": "Question: Who directed the movie La Dolce Vita?\nAnswer:",
+        "target": "Federico Fellini"
+    },
+    {
+        "prompt": "Question: Which country does the airline LACSA come from?\nAnswer:",
+        "target": "Costa Rica"
+    },
+    {
+        "prompt": "Question: Who directed 2001: A Space Odyssey?\nAnswer:",
+        "target": "Stanley Kubrick"
+    },
+    {
+        "prompt": "Question: Which is the largest of the Japanese Volcano Islands?\nAnswer:",
+        "target": "Iwo Jima"
+    },
+    {
+        "prompt": "Question: Ezzard Charles was a world champion in which sport?\nAnswer:",
+        "target": "Boxing"
+    },
+    {
+        "prompt": "Question: Who was the first woman to make a solo flight across the Atlantic?\nAnswer:",
+        "target": "Amelia Earhart"
+    },
+    {
+        "prompt": "Question: Which port lies between Puget Sound and Lake Washington?\nAnswer:",
+        "target": "Seattle"
+    },
+    {
+        "prompt": "Question: In which city were Rotary Clubs set up in 1905?\nAnswer:",
+        "target": "Chicago"
+    },
+    {
+        "prompt": "Question: Who became US Vice President when Spiro Agnew resigned?\nAnswer:",
+        "target": "Gerald Ford"
+    },
+    {
+        "prompt": "Question: In which decade of the 20th century was Billy Crystal born?\nAnswer:",
+        "target": "1940s"
+    },
+    {
+        "prompt": "Question: Which George invented the Kodak roll-film camera?\nAnswer:",
+        "target": "George Eastman"
+    },
+    {
+        "prompt": "Question: Which series had the characters Felix Unger and Oscar Madison?\nAnswer:",
+        "target": "The Odd Couple"
+    },
+    {
+        "prompt": "Question: Who along with Philips developed the CD in the late 70s?\nAnswer:",
+        "target": "Sony"
+    },
+    {
+        "prompt": "Question: Where is the multinational Nestle based?\nAnswer:",
+        "target": "Switzerland"
+    },
+    {
+        "prompt": "Question: Do You Know Where You're Going To? was the theme from which film?\nAnswer:",
+        "target": "Mahogany"
+    },
+    {
+        "prompt": "Question: 19969 was the Chinese year of which creature?\nAnswer:",
+        "target": "Rat"
+    },
+    {
+        "prompt": "Question: In the 90s how many points have been awarded for finishing second in a Grand Prix?\nAnswer:",
+        "target": "6"
+    },
+    {
+        "prompt": "Question: Stapleton international airport is in which US state?\nAnswer:",
+        "target": "Colorado"
+    },
+    {
+        "prompt": "Question: What was Kevin Kline's first movie?\nAnswer:",
+        "target": "Sophie's Choice"
+    },
+    {
+        "prompt": "Question: Which actor had a Doberman Pinscher called Kirk?\nAnswer:",
+        "target": "William Shatner"
+    },
+    {
+        "prompt": "Question: What day of the week was the Wall Street Crash?\nAnswer:",
+        "target": "Tuesday"
+    },
+    {
+        "prompt": "Question: The US signed a treaty with which country to allow the construction of the Panama Canal?\nAnswer:",
+        "target": "Colombia"
+    },
+    {
+        "prompt": "Question: What was Prince's last No 1 of the 80s?\nAnswer:",
+        "target": "Batdance"
+    },
+    {
+        "prompt": "Question: Man In The Mirror first featured on which Michel Jackson album?\nAnswer:",
+        "target": "Bad"
+    },
+    {
+        "prompt": "Question: Where was the first battle with US involvement in the Korean War?\nAnswer:",
+        "target": "Osan"
+    },
+    {
+        "prompt": "Question: On which Caribbean island did Princess Diana spend he first Christmas after her divorce was announced?\nAnswer:",
+        "target": "Barbuda"
+    },
+    {
+        "prompt": "Question: In which decade was Arnold Schwarzenegger born?\nAnswer:",
+        "target": "1940s"
+    },
+    {
+        "prompt": "Question: Which musical featured the song Thank Heaven for Little Girls?\nAnswer:",
+        "target": "Gigi"
+    },
+    {
+        "prompt": "Question: The Queen Elizabeth liner was destroyed by fire in the 70s in which harbour?\nAnswer:",
+        "target": "Hong Kong"
+    },
+    {
+        "prompt": "Question: What breed of dog did Columbo own?\nAnswer:",
+        "target": "Basset Hound"
+    },
+    {
+        "prompt": "Question: What was the first movie western called?\nAnswer:",
+        "target": "The Great Train Robbery"
+    },
+    {
+        "prompt": "Question: Which Oscar-winning actress was born on exactly the same day as actress Lindsay Wagner?\nAnswer:",
+        "target": "Meryl Streep"
+    },
+    {
+        "prompt": "Question: Which Amendment to the Constitution brought in prohibition in 1920?\nAnswer:",
+        "target": "18th"
+    },
+    {
+        "prompt": "Question: Which oil scandal hit the US in 1924?\nAnswer:",
+        "target": "Teapot Dome"
+    },
+    {
+        "prompt": "Question: Phil Collins appeared in which Spielberg film with Robin Williams?\nAnswer:",
+        "target": "Hook"
+    },
+    {
+        "prompt": "Question: 1998 was the Chinese year of which creature?\nAnswer:",
+        "target": "Tiger"
+    },
+    {
+        "prompt": "Question: Which country does musician Alfred Brendel come from?\nAnswer:",
+        "target": "Austria"
+    },
+    {
+        "prompt": "Question: Theodore Francis international airport is in which US state?\nAnswer:",
+        "target": "Rhode Island"
+    },
+    {
+        "prompt": "Question: To the nearest million, what is the population of London, England?\nAnswer:",
+        "target": "9 million"
+    },
+    {
+        "prompt": "Question: What did Clarice Cliff create?\nAnswer:",
+        "target": "Pottery"
+    },
+    {
+        "prompt": "Question: Which James Bond film features a song by Louis Armstrong?\nAnswer:",
+        "target": "On Her Majesty's Secret Service"
+    },
+    {
+        "prompt": "Question: In what year were US ground troops first dispatched to Vietnam?\nAnswer:",
+        "target": "1965"
+    },
+    {
+        "prompt": "Question: In 1999 Anna Kournikova signed a lucrative contract to model what?\nAnswer:",
+        "target": "Sports bras"
+    },
+    {
+        "prompt": "Question: Which member of the Monkees came from Washington DC?\nAnswer:",
+        "target": "Peter Tork"
+    },
+    {
+        "prompt": "Question: Which ship was sunk by a German submarine in 1915 with a loss of 1400 lives including 128 Americans?\nAnswer:",
+        "target": "RMS Lusitania"
+    },
+    {
+        "prompt": "Question: In what decade were video recorders first developed?\nAnswer:",
+        "target": "1950s"
+    },
+    {
+        "prompt": "Question: Who had the noels Spy Hook and Spy Line published in the 80s?\nAnswer:",
+        "target": "Len Deighton"
+    },
+    {
+        "prompt": "Question: the first credit cards were for use in what type of establishments?\nAnswer:",
+        "target": "Restaurants"
+    },
+    {
+        "prompt": "Question: In which country was Ursula Andrews born?\nAnswer:",
+        "target": "Switzerland"
+    },
+    {
+        "prompt": "Question: What was CBS TV news broadcaster Walter Cronkite's stock closing phrase?\nAnswer:",
+        "target": "And that's the way it is"
+    },
+    {
+        "prompt": "Question: Who had a 70s No 1 hit with Let Your Love Flow?\nAnswer:",
+        "target": "The Bellamy Brothers"
+    },
+    {
+        "prompt": "Question: Which state renewed Mike Tyson's boxing license in 1998?\nAnswer:",
+        "target": "Nevada"
+    },
+    {
+        "prompt": "Question: Neil Armstrong was a pilot in which war?\nAnswer:",
+        "target": "Korean War"
+    },
+    {
+        "prompt": "Question: Which English-born US citizen hosted Masterpiece theater?\nAnswer:",
+        "target": "Alistair Cooke"
+    },
+    {
+        "prompt": "Question: Nickelodeon was founded in 1979 by which company?\nAnswer:",
+        "target": "Warner-Amex Satellite Entertainment"
+    },
+    {
+        "prompt": "Question: Which element along with polonium did the Curies discover?\nAnswer:",
+        "target": "Radium"
+    },
+    {
+        "prompt": "Question: In The Banana Splits what sort of animal was Snorky?\nAnswer:",
+        "target": "Elephant"
+    },
+    {
+        "prompt": "Question: Who had an 80s No 1 hit with Can't Fight This Feeling?\nAnswer:",
+        "target": "REO Speedwagon"
+    },
+    {
+        "prompt": "Question: Which parallel was the truce line in the Korean War?\nAnswer:",
+        "target": "38th Parallel"
+    },
+    {
+        "prompt": "Question: On a computer keyboard which letter is between A and D?\nAnswer:",
+        "target": "S"
+    },
+    {
+        "prompt": "Question: Which musical featured the song Flash Bang, Wallop?\nAnswer:",
+        "target": "Half a Sixpence"
+    },
+    {
+        "prompt": "Question: What was Hitchcock's first sound movie?\nAnswer:",
+        "target": "Blackmail"
+    },
+    {
+        "prompt": "Question: What are the international registration letters of a vehicle from Turkey?\nAnswer:",
+        "target": "TR"
+    },
+    {
+        "prompt": "Question: Who wrote The Turn Of The Screw in the 19th century and The Ambassadors in the 20th?\nAnswer:",
+        "target": "Henry James"
+    },
+    {
+        "prompt": "Question: Which American nuclear submarine was the first to sail across the North Pole under the ice cap?\nAnswer:",
+        "target": "USS Nautilus"
+    },
+    {
+        "prompt": "Question: What was John Glenn/'s first spacecraft called?\nAnswer:",
+        "target": "Friendship 7"
+    },
+    {
+        "prompt": "Question: Which branch of medicine is concerned with disorders of the blood?\nAnswer:",
+        "target": "Hematology"
+    },
+    {
+        "prompt": "Question: Where was The Iron Triangle?\nAnswer:",
+        "target": "South Vietnam"
+    },
+    {
+        "prompt": "Question: What is the correct name of laughing gas?\nAnswer:",
+        "target": "Nitrous oxide"
+    },
+    {
+        "prompt": "Question: What is the distance between bases on a little league baseball field?\nAnswer:",
+        "target": "60 feet"
+    },
+    {
+        "prompt": "Question: How many home runs did baseball great Ty Cobb hit in the three world series in which he played?\nAnswer:",
+        "target": "0"
+    },
+    {
+        "prompt": "Question: \"What breakfast food gets its name from the German word for \"\"stirrup\"\"?\"\nAnswer:",
+        "target": "Bagel"
+    },
+    {
+        "prompt": "Question: What popular drink did a Dutch medical professor produce in his laboratory while trying to come up with a blood cleanser that could be sold in drugstores?\nAnswer:",
+        "target": "Gin"
+    },
+    {
+        "prompt": "Question: What American city produces most of the egg rolls sold in grocery stores in the United States?\nAnswer:",
+        "target": "Houston"
+    },
+    {
+        "prompt": "Question: When Birdseye introduced the first frozen food in 1930, what did the company call it/\nAnswer:",
+        "target": "Frosted food"
+    },
+    {
+        "prompt": "Question: Which 100-mile long waterway links the Mediterranean and the Red Sea?\nAnswer:",
+        "target": "Suez Canal"
+    },
+    {
+        "prompt": "Question: In which country is the Aswan Dam?\nAnswer:",
+        "target": "Egypt"
+    },
+    {
+        "prompt": "Question: Where did Idi Amin rule from 1971-1979?\nAnswer:",
+        "target": "Uganda"
+    },
+    {
+        "prompt": "Question: Which country has the rand as its currency?\nAnswer:",
+        "target": "South Africa"
+    },
+    {
+        "prompt": "Question: What is the former name of the People's Republic of Venin?\nAnswer:",
+        "target": "Dahomey"
+    },
+    {
+        "prompt": "Question: In which country are Tangier and Casablanca?\nAnswer:",
+        "target": "Morocco"
+    },
+    {
+        "prompt": "Question: Who was the Egyptian president who was assassinated in 1981?\nAnswer:",
+        "target": "Anwar Sadat"
+    },
+    {
+        "prompt": "Question: Which country was called Upper Volta until 1984?\nAnswer:",
+        "target": "Burkina Faso"
+    },
+    {
+        "prompt": "Question: Who was the Egyptian king whose tomb an treasures were discovered in the Valley of the Kings in 1922?\nAnswer:",
+        "target": "Tutankhamun"
+    },
+    {
+        "prompt": "Question: Name the East African country which lies on the equator.\nAnswer:",
+        "target": "Kenya"
+    },
+    {
+        "prompt": "Question: In which country did King Hassan II ascend the throne in 1961?\nAnswer:",
+        "target": "Morocco"
+    },
+    {
+        "prompt": "Question: Which British general was killed at Khartoum in 1885?\nAnswer:",
+        "target": "Charles George Gordon"
+    },
+    {
+        "prompt": "Question: Which actor won an Academy Award for his performance in The African Queen?\nAnswer:",
+        "target": "Humphrey Bogart"
+    },
+    {
+        "prompt": "Question: Who wrote the novel Cry, the Beloved Country about South Africa?\nAnswer:",
+        "target": "Alan Paton"
+    },
+    {
+        "prompt": "Question: What is the capital of Kenya?\nAnswer:",
+        "target": "Nairobi"
+    },
+    {
+        "prompt": "Question: From which European country did Angola achieve independence in 1975?\nAnswer:",
+        "target": "Portugal"
+    },
+    {
+        "prompt": "Question: Which country mainly makes up the Horn of Africa?\nAnswer:",
+        "target": "Somalia"
+    },
+    {
+        "prompt": "Question: What is the capital of Sierra Leone?\nAnswer:",
+        "target": "Freetown"
+    },
+    {
+        "prompt": "Question: Which country is the island of Zanzibar part of?\nAnswer:",
+        "target": "Tanzania"
+    },
+    {
+        "prompt": "Question: What is Africa's largest country?\nAnswer:",
+        "target": "Algeria"
+    },
+    {
+        "prompt": "Question: Which African country is bordered by Benin, Ghana, Ivory Coast, Niger, and Mali?\nAnswer:",
+        "target": "Burkina Faso"
+    },
+    {
+        "prompt": "Question: Who was the woman sentenced to six years in jail after the murder of Stompei Seipi?\nAnswer:",
+        "target": "Winnie Mandela"
+    },
+    {
+        "prompt": "Question: In which country are the towns of Gweru and Kwekwe?\nAnswer:",
+        "target": "Zimbabwe"
+    },
+    {
+        "prompt": "Question: Who was the founder of the Back to Africa movement who largely inspired Rastafarianism?\nAnswer:",
+        "target": "Marcus Garvey"
+    },
+    {
+        "prompt": "Question: Which African country is sandwiched between Ghana and Benin?\nAnswer:",
+        "target": "Togo"
+    },
+    {
+        "prompt": "Question: The Zambesi and which other river define the borders of Matabeleland?\nAnswer:",
+        "target": "Limpopo"
+    },
+    {
+        "prompt": "Question: In which mountains are Camp David?\nAnswer:",
+        "target": "Catoctin Mountains"
+    },
+    {
+        "prompt": "Question: Who sang the title song for the Bond film A View To A Kill?\nAnswer:",
+        "target": "Duran Duran"
+    },
+    {
+        "prompt": "Question: In which country did General Jaruzelski impose marital law in 1981?\nAnswer:",
+        "target": "Poland"
+    },
+    {
+        "prompt": "Question: Who won the Oscar for directing It Happened One Night?\nAnswer:",
+        "target": "Frank Capra"
+    },
+    {
+        "prompt": "Question: Hellenikon international airport is in which country?\nAnswer:",
+        "target": "Greece"
+    },
+    {
+        "prompt": "Question: Who had a 60s No 1 with Lightnin' Strikes?\nAnswer:",
+        "target": "Lou Christie"
+    },
+    {
+        "prompt": "Question: In which year was CNN founded?\nAnswer:",
+        "target": "1980"
+    },
+    {
+        "prompt": "Question: Who was President Reagan's Secretary for Defense from 1987 to 1989?\nAnswer:",
+        "target": "Frank Carlucci"
+    },
+    {
+        "prompt": "Question: Which famous brother of Talia Shire does not share her last name?\nAnswer:",
+        "target": "Francis Ford Coppola"
+    },
+    {
+        "prompt": "Question: In basketball where do the Celtics come from?\nAnswer:",
+        "target": "Boston"
+    },
+    {
+        "prompt": "Question: Which Disney film had the theme tune A Whole New World?\nAnswer:",
+        "target": "Aladdin"
+    },
+    {
+        "prompt": "Question: What does MG sand for in Booker T & The MG's?\nAnswer:",
+        "target": "Memphis Group"
+    },
+    {
+        "prompt": "Question: Florence Ballard was a member of which girl group?\nAnswer:",
+        "target": "The Supremes"
+    },
+    {
+        "prompt": "Question: Who was born first, Susan Sarandon or Glenn Close?\nAnswer:",
+        "target": "Susan Sarandon"
+    },
+    {
+        "prompt": "Question: Who wrote the novel The Go Between?\nAnswer:",
+        "target": "L. P. Hartley"
+    },
+    {
+        "prompt": "Question: In which musical do the sweeps sing Chim Chim Cheree?\nAnswer:",
+        "target": "Mary Poppins"
+    },
+    {
+        "prompt": "Question: Who had a big 60s No 1 with Tossin' and Turnin'?\nAnswer:",
+        "target": "Bobby Lewis"
+    },
+    {
+        "prompt": "Question: Sam Phillips was owner of which legendary recording studio?\nAnswer:",
+        "target": "Sun Studio"
+    },
+    {
+        "prompt": "Question: Which actor played Maxwell Smart?\nAnswer:",
+        "target": "Don Adams"
+    },
+    {
+        "prompt": "Question: On a computer keyboard which letter on the same line is between C and B?\nAnswer:",
+        "target": "V"
+    },
+    {
+        "prompt": "Question: Lunar 10's Lunar Excursion Module was named after which famous character?\nAnswer:",
+        "target": "Snoopy"
+    },
+    {
+        "prompt": "Question: In which decade did golfer Gary Player last win the British Open?\nAnswer:",
+        "target": "1970s"
+    },
+    {
+        "prompt": "Question: Sarah FitzGerald has been a 90s world champion in which sport?\nAnswer:",
+        "target": "Squash"
+    },
+    {
+        "prompt": "Question: Where was the peace treaty signed that brought World War I to an end?\nAnswer:",
+        "target": "Versailles"
+    },
+    {
+        "prompt": "Question: Which Welsh singer was invited to sing at the White House on Millennium Eve?\nAnswer:",
+        "target": "Tom Jones"
+    },
+    {
+        "prompt": "Question: Which company was responsible for the oil spill in Alaska in 1989?\nAnswer:",
+        "target": "Exxon"
+    },
+    {
+        "prompt": "Question: In which decade of the 20th century was the FBI set up?\nAnswer:",
+        "target": "1900s"
+    },
+    {
+        "prompt": "Question: In which decade of the 20th century was Dan Aykroyd born?\nAnswer:",
+        "target": "1950s"
+    },
+    {
+        "prompt": "Question: Which American wrote The Game of Chess in 1959?\nAnswer:",
+        "target": "Bobby Fischer"
+    },
+    {
+        "prompt": "Question: Which leader did Hitler meet in the Brenner Pass in WWII?\nAnswer:",
+        "target": "Benito Mussolini"
+    },
+    {
+        "prompt": "Question: Which company first manufactured the electric toothbrush?\nAnswer:",
+        "target": "Bristol-Myers Squibb"
+    },
+    {
+        "prompt": "Question: Who lived under the pseudonym of Harriet Brown in New York form the 40s to the 90s?\nAnswer:",
+        "target": "Greta Garbo"
+    },
+    {
+        "prompt": "Question: Which actor bought the island of Tetiaroa?\nAnswer:",
+        "target": "Marlon Brando"
+    },
+    {
+        "prompt": "Question: Between 1952 and 1954 did the number of TV stations in the USA double, triple or quadruple?\nAnswer:",
+        "target": "Triple"
+    },
+    {
+        "prompt": "Question: Which musical featured the song You'll Never Walk Alone?\nAnswer:",
+        "target": "Carousel"
+    },
+    {
+        "prompt": "Question: In which year was Bloody Sunday in Londonderry?\nAnswer:",
+        "target": "1972"
+    },
+    {
+        "prompt": "Question: The first untethered space walk took place from which space craft?\nAnswer:",
+        "target": "Challenger"
+    },
+    {
+        "prompt": "Question: What was the main color of a Storm trooper in Star Wars?\nAnswer:",
+        "target": "White"
+    },
+    {
+        "prompt": "Question: Richard Nixon was Vice President to which US state?\nAnswer:",
+        "target": "Dwight D. Eisenhower"
+    },
+    {
+        "prompt": "Question: Luxor international airport is in which country?\nAnswer:",
+        "target": "Egypt"
+    },
+    {
+        "prompt": "Question: Which country did Albert Einstein move to as the Nazis rose to power?\nAnswer:",
+        "target": "United States"
+    },
+    {
+        "prompt": "Question: In the 90s how many points have been awarded for finishing first in a Grand Prix?\nAnswer:",
+        "target": "10"
+    },
+    {
+        "prompt": "Question: Which lawyer made Raymond Burr famous?\nAnswer:",
+        "target": "Perry Mason"
+    },
+    {
+        "prompt": "Question: Which broadcasting company did Edward J Noble found?\nAnswer:",
+        "target": "American Broadcasting Company"
+    },
+    {
+        "prompt": "Question: In which decade did the Jackson 5 sign to Motown?\nAnswer:",
+        "target": "1960s"
+    },
+    {
+        "prompt": "Question: How many vice presidents did Franklin D Roosevelt have?\nAnswer:",
+        "target": "3"
+    },
+    {
+        "prompt": "Question: In which state is Harrah's Auto Collection situated?\nAnswer:",
+        "target": "Nevada"
+    },
+    {
+        "prompt": "Question: What was the name of Gene Autry's horse?\nAnswer:",
+        "target": "Champion"
+    },
+    {
+        "prompt": "Question: Which city has a sports team of Steelers and team of Pirates?\nAnswer:",
+        "target": "Pittsburgh"
+    },
+    {
+        "prompt": "Question: What did Fort Dearborn, Indian Territory change its name to?\nAnswer:",
+        "target": "Chicago"
+    },
+    {
+        "prompt": "Question: Bill Berry retired through ill health as a drummer in which band?\nAnswer:",
+        "target": "R.E.M."
+    },
+    {
+        "prompt": "Question: Leslie Nielsen trained in which of the armed services in WWII?\nAnswer:",
+        "target": "Royal Canadian Air Force"
+    },
+    {
+        "prompt": "Question: What went with Blood and Sweat in the name of the 60s rock band?\nAnswer:",
+        "target": "Tears"
+    },
+    {
+        "prompt": "Question: Which musical featured the song I Feel Pretty?\nAnswer:",
+        "target": "West Side Story"
+    },
+    {
+        "prompt": "Question: Who produced the first Jetliner in 1957?\nAnswer:",
+        "target": "Boeing"
+    },
+    {
+        "prompt": "Question: In which decade of the 20th century was James Caan born?\nAnswer:",
+        "target": "1940s"
+    },
+    {
+        "prompt": "Question: In which country is the deepwater port of Trondheim?\nAnswer:",
+        "target": "Norway"
+    },
+    {
+        "prompt": "Question: In which state is Camp David?\nAnswer:",
+        "target": "Maryland"
+    },
+    {
+        "prompt": "Question: What was the Statue of Liberty originally called?\nAnswer:",
+        "target": "Liberty Enlightening the World"
+    },
+    {
+        "prompt": "Question: Who sang the Bond theme form From Russia With Love?\nAnswer:",
+        "target": "Matt Monro"
+    },
+    {
+        "prompt": "Question: Which company was responsible for the oil spill in New York harbor in 1990?\nAnswer:",
+        "target": "Exxon"
+    },
+    {
+        "prompt": "Question: In which country was Arnold Schwarzenegger born?\nAnswer:",
+        "target": "Austria"
+    },
+    {
+        "prompt": "Question: Who had an 80s No 1 with Don't You Want Me?\nAnswer:",
+        "target": "The Human League"
+    },
+    {
+        "prompt": "Question: Who had 70s hits with Have You Seen Her and Oh Girl?\nAnswer:",
+        "target": "The Chi-Lites"
+    },
+    {
+        "prompt": "Question: In which decade of the 20th century was Father's Day first celebrated?\nAnswer:",
+        "target": "1910s"
+    },
+    {
+        "prompt": "Question: \"What was the name of the \"\"girl with kaleidoscope eyes\"\" in a Beatles song?\"\nAnswer:",
+        "target": "Lucy"
+    }
+]
